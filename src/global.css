@@ -732,11 +732,12 @@ header.big a.underline:hover { opacity: .5; }
 }
 
 /* Home hero scene: full-screen dithered meadow with the site line over it.
-   The lower half fades into the picture's own sky blue so white text reads
-   over the white dither without a muddy black gradient. */
+   The lower half fades into the picture's own sky colour so white text reads
+   over the light dither without a muddy black gradient. Re-sample --hero-tint
+   from the sky when the picture changes. */
 
 header.hero-scene {
-  --hero-blue: 8, 56, 240;
+  --hero-tint: 208, 72, 24;
   align-items: flex-end;
   box-sizing: border-box;
   color: #fff;
@@ -797,9 +798,9 @@ header.hero-scene {
 
 .hero-scene-media img.is-loaded { opacity: 1; }
 
-/* Fades the bottom into the sky blue; small type sits on the solid end of it. */
+/* Fades the bottom into the sky colour; small type sits on the solid end of it. */
 header.hero-scene::after {
-  background: linear-gradient(180deg, transparent 28%, rgba(var(--hero-blue), .6) 58%, rgba(var(--hero-blue), .94) 100%);
+  background: linear-gradient(180deg, transparent 28%, rgba(var(--hero-tint), .6) 58%, rgba(var(--hero-tint), .94) 100%);
   content: "";
   inset: 0;
   pointer-events: none;

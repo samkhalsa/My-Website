@@ -3,6 +3,9 @@ export const SITE_URL = 'https://samits.life'
 
 export const PENSEUM_URL = 'https://penseum.com'
 
+/** What the hero line links to. */
+export const SAUCE_URL = 'https://spreadsauce.com'
+
 /** Shown under "PAST WORK" in the footer. Fill in as needed. */
 export const PAST_WORK: { href: string; label: string }[] = [
   { href: PENSEUM_URL, label: 'Penseum' },

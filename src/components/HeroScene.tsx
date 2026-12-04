@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { FormattedMessage, useIntl } from 'react-intl'
-import { PENSEUM_URL } from '../content/site'
+import { SAUCE_URL } from '../content/site'
 import hero from '../content/hero.json'
 import { OBJECT_POSITION, Stickers } from './Stickers'
 
@@ -69,7 +69,7 @@ export function HeroScene({ children }: { children?: ReactNode }) {
                 </span>
               ),
               u: (chunks: ReactNode) => (
-                <a className="underline" href={PENSEUM_URL} target="_blank" rel="noopener noreferrer">
+                <a className="underline" href={SAUCE_URL} target="_blank" rel="noopener noreferrer">
                   {chunks}
                 </a>
               ),
